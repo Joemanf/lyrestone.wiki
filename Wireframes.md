@@ -8,10 +8,10 @@
 ![Scene1](https://i.imgur.com/METyHBp.png)
 
 # Scene (3 choices)
-![Scene2](https://imgur.com/7ShjhCm)
+![Scene2](https://imgur.com/7ShjhCm.png)
 
 # Story Creator
-![Create](https://imgur.com/4jmqsul)
+![Create](https://imgur.com/4jmqsul.png)
 
 # Different Scenes in creation
-![Scenes Example](https://imgur.com/Dmj0Wxl)
+![Scenes Example](https://imgur.com/Dmj0Wxl.png)
