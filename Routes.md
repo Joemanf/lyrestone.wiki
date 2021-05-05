@@ -7,8 +7,9 @@
 * GET /:characterId/edit - Page to edit a character
 
 # Back End Routes
-* POST /:storyId - Post a story
-* DELETE /:storyId - Delete a story
+* GET /stories - Get all stories
+* POST /stories/:storyId - Post a story
+* DELETE /stories/:storyId - Delete a story
 * POST /:storyId/:sceneId - Post a scene to a story
 * DELETE /:storyId/:sceneId - Remove a scene
 * POST /:characterId - Post a new character
